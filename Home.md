@@ -10,3 +10,6 @@
 - [Unique units](https://github.com/Laurelia/Powder-and-shot/wiki/Unique_Units)
 
 ## [Buildings](https://github.com/Laurelia/Powder-and-shot/wiki/Buildings)
+
+
+## [Officers](https://github.com/Laurelia/Powder-and-shot/wiki/Officers)
